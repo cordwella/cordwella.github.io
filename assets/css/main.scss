@@ -1,0 +1,15 @@
+---
+---
+
+@import "type-on-strap";
+
+
+// Dark mode
+html[data-theme="dark"] {
+  --link: #5ec4ff;
+  --background: #1e2228;
+  --text: #dde3ea;
+  --h1: #c9a0ff;
+  --h2: #c9a0ff;
+  --h3: #c9a0ff;
+}

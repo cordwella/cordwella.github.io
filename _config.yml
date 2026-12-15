@@ -1,15 +1,42 @@
-remote_theme: pages-themes/minimal@v0.2.0
+# SITE CONFIGURATION
+url: "https://cordwella.github.io"
+baseurl: ""
+
+# THEME-SPECIFIC CONFIGURATION
+# Theme: Type on Strap, https://github.com/sylhare/Type-on-Strap (v2.5.3)
+title: Amelia Cordwell
+# avatar: assets/img/logo.png                             # Shown in the navbar
+favicon: assets/favicon.ico                             # Theme default favicon
+
+description: Astrophysicist @ Charles University in Prague. I work on hydrodynamical simulations of binary stars.
+
+# Footer text is left unset so the theme's default is used.
+
+# Features
+katex: true                                             # Math rendering
+google_analytics:                                       # Disabled
+cookie_consent: false
+color_theme: dark                                       # auto, dark or light
+
+# BUILD SETTINGS
+sass:
+  style: compressed
+  quiet_deps: true
+
+remote_theme: sylhare/Type-on-Strap@v2.5.3
 
 plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
+  - jekyll-remote-theme
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-feed
 
-title: Amelia J. Cordwell
-logo: /assets/img/logo.png
-show_downloads: false
-google_analytics: false
+exclude:
+  - ".jekyll-cache"
+  - ".sass-cache"
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "vendor"
+  - "README.md"
 
-description: |
-   <p> I am an an astrophysics PhD student in the Astrophysical Fluid Dynamics group at 
-   the Department of Applied Mathematics and Theoretical Physics at the University of Cambridge. </p>
-
-   <p> From October 2026 I will be based in Ondrej Pejcha's time-domain astronomy group in Charles University in Prague where I will be working on hydrodynamical simulations of binary stars. </p>
+header_feature_image: assets/img/orion.jpg
